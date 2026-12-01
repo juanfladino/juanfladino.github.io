@@ -70,7 +70,7 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--accent); outlin
 .textlink { display: inline-flex; align-items: center; min-height: 44px; padding: 10px 0; margin: 0; background: none; border: 0; font: 700 14px Lato, sans-serif; color: var(--accent); cursor: pointer; text-decoration: none; }
 .textlink:hover { text-decoration: underline; color: var(--accent-dark); }
 .paper__summary { margin: 0; font-size: 15px; }
-.abstract { flex: 1 1 100%; background: var(--panel); padding: 18px 20px; font-size: 14px; color: var(--soft); }
+.abstract { flex: 1 1 100%; background: var(--panel); padding: 18px 20px; font-size: 15px; color: var(--soft); }
 .abstract p { margin: 0; }
 .featured { margin-bottom: 14px; padding-bottom: 14px; border-bottom: 1px solid var(--line); }
 .featured__label { font-size: 11px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: var(--muted); margin-bottom: 6px !important; }
