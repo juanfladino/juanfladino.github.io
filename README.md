@@ -1,9 +1,13 @@
 # juanfladino.github.io
 
-The website is offline for now while it is being finished.
+Personal website of Juan Felipe Ladino: https://juanfladino.github.io
 
-The complete site (a plain static page, no build step) is kept in the
-[`site-draft`](https://github.com/juanfladino/juanfladino.github.io/tree/site-draft) branch.
-To put it back online, merge `site-draft` into `master`.
+A plain static site, with no build step.
 
-The previous Jekyll (AcademicPages) version is still in this repository's history (commit e412a72).
+- `index.html`: all the text. Each paper is one `<article class="paper">` block; copy a block to add a paper.
+- `assets/css/site.css`: colours, fonts and layout. The colours are the variables at the top.
+- `assets/js/site.js`: opens and closes the abstracts.
+- `images/`: the portrait and, later, one figure per paper. To show a figure, add
+  `<a class="paper__figlink" href="images/NAME.png" target="_blank"><img class="paper__fig" src="images/NAME.png" alt="Short description"></a>` as the first line inside that paper's block.
+
+The previous Jekyll (AcademicPages) version of the site is still in this repository's history (commit e412a72).
